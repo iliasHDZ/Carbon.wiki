@@ -76,4 +76,4 @@ Pressing _q_ wil close the program.
 
 Perfect!
 
-In the next tutorial I am going to show how to add text labels and buttons.
+In the next tutorial, I am going to show how to add text labels.
