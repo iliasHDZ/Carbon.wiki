@@ -78,9 +78,8 @@ We put it under c.main]]
 ```
 
 let's try it out:
-![Final Result](https://imgur.com/HXT9P6y)
 
-(I don't know if the image works...)
+![Final Result](https://i.imgur.com/HXT9P6y.png)
 
 The label does show up but it doesn't fit with the background color.
 
@@ -92,7 +91,8 @@ c.main.BackgroundColor = colors.blue
 ```
 
 Let's see:
-![Background Change](https://imgur.com/gyZZkAn)
+
+![Background Change](https://i.imgur.com/gyZZkAn.png)
 
 Much better!
 
