@@ -15,9 +15,9 @@ This is the object above this object in the hierarchy.
 ## Functions
 ( Functions are run like this: object:FunctionName() )
 
-### _Instance[]_ **GetChildren()**
-This return a table of objects that are below this object.
-
 ### _void_ **Destroy()**
 This deletes all the objects children and removes itself from the hierarchy.
+
+### _Instance[]_ **GetChildren()**
+This return a table of objects that are below this object.
 
