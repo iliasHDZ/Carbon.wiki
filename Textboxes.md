@@ -1,7 +1,7 @@
 In this tutorial we are going to see how to make textboxes.
 First we are going to make one like always:
 ```lua
-local myTextbox = c.new("Textbox")
+local myTextbox = c.new("TextBox")
 myTextbox.Name = "Input"
 ```
 Then we are going to set the position and size:
