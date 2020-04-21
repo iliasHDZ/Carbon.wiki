@@ -4,6 +4,8 @@ Making frames if very simple and straight forward:
 ```lua
 local myFrame = c.new("Frame") -- Creates a new frame
 
+myFrame.Name = "myFrame" -- Gives it a name
+
 myFrame.Position = Uiv2.new(0, 2, 0, 2) -- Sets the position
 myFrame.Size = Uiv2.new(0.5, 0, 0.5, 0) -- Makes the frame half the size of the screen
 myFrame.BackgroundColor = colors.lightBlue -- Makes it light blue
